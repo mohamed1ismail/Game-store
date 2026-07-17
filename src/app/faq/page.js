@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import styles from './static.module.css';
+import styles from '../static.module.css';
 
 const FAQ_ITEMS = [
   { q: "How long does digital delivery take?", a: "Delivery is instant! As soon as payment is confirmed, your game keys or account details will display in your user dashboard and be emailed to you." },

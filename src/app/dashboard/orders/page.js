@@ -2,7 +2,7 @@
 import { useAuth } from '@/context/AuthContext';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import styles from './dashboard.module.css';
+import styles from '../dashboard.module.css';
 
 // Mock Order History with delivered keys
 const MOCK_ORDERS = [
@@ -49,16 +49,16 @@ export default function OrdersPage() {
             </div>
             <nav className={styles.nav}>
               <Link href="/dashboard" className={styles.navLink}>
-                📊 Dashboard
+                Dashboard
               </Link>
               <Link href="/dashboard/orders" className={`${styles.navLink} ${styles.activeLink}`}>
-                📦 Orders & Keys
+                Orders & Keys
               </Link>
               <Link href="/dashboard/wishlist" className={styles.navLink}>
-                ❤️ Wishlist
+                Wishlist
               </Link>
               <button className={`${styles.navLink} ${styles.logoutBtn}`} onClick={logout}>
-                🚪 Logout
+                Logout
               </button>
             </nav>
           </aside>

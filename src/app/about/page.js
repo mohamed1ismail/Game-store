@@ -1,6 +1,6 @@
 'use client';
 import { useLanguage } from '@/context/LanguageContext';
-import styles from './static.module.css';
+import styles from '../static.module.css';
 
 export default function AboutPage() {
   const { t } = useLanguage();

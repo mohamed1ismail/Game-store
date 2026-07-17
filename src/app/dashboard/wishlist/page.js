@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { products } from '@/data/products';
 import ProductCard from '@/components/ProductCard/ProductCard';
-import styles from './dashboard.module.css';
+import styles from '../dashboard.module.css';
 
 export default function WishlistPage() {
   const { user, logout } = useAuth();
@@ -33,16 +33,16 @@ export default function WishlistPage() {
             </div>
             <nav className={styles.nav}>
               <Link href="/dashboard" className={styles.navLink}>
-                📊 Dashboard
+                Dashboard
               </Link>
               <Link href="/dashboard/orders" className={styles.navLink}>
-                📦 Orders & Keys
+                Orders & Keys
               </Link>
               <Link href="/dashboard/wishlist" className={`${styles.navLink} ${styles.activeLink}`}>
-                ❤️ Wishlist
+                Wishlist
               </Link>
               <button className={`${styles.navLink} ${styles.logoutBtn}`} onClick={logout}>
-                🚪 Logout
+                Logout
               </button>
             </nav>
           </aside>

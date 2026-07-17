@@ -1,5 +1,5 @@
 'use client';
-import styles from './static.module.css';
+import styles from '../static.module.css';
 
 export default function TermsPage() {
   return (

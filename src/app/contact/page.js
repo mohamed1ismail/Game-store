@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { useToast } from '@/components/UI/ToastProvider';
-import styles from './static.module.css';
+import styles from '../static.module.css';
 
 export default function ContactPage() {
   const { addToast } = useToast();
