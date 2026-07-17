@@ -1,0 +1,213 @@
+.footer {
+  position: relative;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--bg-border);
+  padding-top: var(--space-16);
+  overflow: hidden;
+}
+
+.glow {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 1px;
+  background: var(--gradient-primary);
+  opacity: 0.6;
+  filter: blur(1px);
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 200px;
+  background: radial-gradient(ellipse, rgba(227,24,55,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr;
+  gap: var(--space-8);
+  margin-bottom: var(--space-12);
+}
+
+/* Brand */
+.brand { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoImg {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
+}
+
+.tagline {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 240px;
+}
+
+.socials {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.socialLink {
+  padding: var(--space-2) var(--space-3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-xs);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.socialLink:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--glow-primary-sm);
+}
+
+/* Columns */
+.col { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.colTitle {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.linkList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.link {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+  text-decoration: none;
+}
+
+.link:hover { color: var(--color-primary); }
+
+/* Newsletter */
+.newsletterDesc {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.subscribeForm {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.subscribeInput {
+  flex: 1;
+  background: var(--bg-card);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-3);
+  color: var(--text-primary);
+  font-size: var(--font-size-sm);
+}
+
+.subscribeInput:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.subscribeBtn { flex-shrink: 0; }
+
+.subscribedMsg {
+  font-size: var(--font-size-sm);
+  color: #10b981;
+  padding: var(--space-3);
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+/* Payment Icons */
+.paymentIcons {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-top: var(--space-2);
+}
+
+.payIcon {
+  padding: 3px 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius-sm);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: var(--bg-border);
+  margin-bottom: var(--space-6);
+}
+
+/* Bottom */
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--space-8);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.copyright {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.bottomLinks {
+  display: flex;
+  gap: var(--space-6);
+}
+
+.bottomLink {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.bottomLink:hover { color: var(--color-primary); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: 1fr 1fr 1fr; }
+  .brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+  .bottom { flex-direction: column; text-align: center; }
+  .bottomLinks { justify-content: center; }
+}
